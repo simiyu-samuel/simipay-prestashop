@@ -82,3 +82,7 @@ docs/                 Merchant, contributor and release documentation
 [MIT](LICENSE). Created by **[Samuel Simiyu](https://simiyu-samuel.vercel.app/)**; contributions are welcome. See [AUTHORS.md](AUTHORS.md), [NOTICE](NOTICE), and the [branding and provenance guide](docs/branding.md). This is an independent community module; no official PrestaShop, Kopo Kopo or M-PESA endorsement or certification is claimed.
 
 Payment contract: [Kopo Kopo API documentation](https://api-docs.kopokopo.com/). Platform integration: [PrestaShop payment modules](https://devdocs.prestashop-project.org/9/modules/payment/) and [native one-page checkout](https://devdocs.prestashop-project.org/9/modules/checkout/module-developers/).
+
+## More tools at SimiForge
+
+This module is one of the free, open-source tools from [SimiForge](https://simiforge.whop.site), Samuel Simiyu's studio for developer tools, UI kits and themes. If your store imports products from spreadsheets, the PHP Data Import Kit there checks CSV files against a schema before you import them.
